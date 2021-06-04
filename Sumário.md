@@ -7,3 +7,14 @@ BEM PROVAVEL QUE EU DIVIDA EM 3 PAGES CADA UM RELATANDO SOBRE 1 PADRÃO. PARA FI
 * Proxy:<br/>
 
 * Command:<br/>
+
+>[20:45] Antonia Vanessa Dias Araujo<br/>
+O wiki do git deve conter:<br/>
+
+>[20:46] Antonia Vanessa Dias Araujo<br/>
+1 pagina  - apresentando a aplicação, os requisitos funcionais e quais os padrões que serão utilizados<br/>
+
+>[20:47] Antonia Vanessa Dias Araujo<br/>
+1 página  para apresentar cada um dos padrões utilizados na aplicação individualmente.<br/>
+
+
