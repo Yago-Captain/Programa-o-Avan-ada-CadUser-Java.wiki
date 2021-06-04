@@ -1,4 +1,7 @@
-Padrões usados:
-Singleton
-Proxy
-Command
+**Padrões usados**:<br/>
+
+* Singleton:<br/>
+
+* Proxy:<br/>
+
+* Command:<br/>
