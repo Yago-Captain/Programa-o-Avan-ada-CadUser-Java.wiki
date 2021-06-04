@@ -1,1 +1,23 @@
-Welcome to the Programa-o-Avan-ada-CadUser-Java wiki!
+**Padrões usados**:<br/>
+UMA BREVE INTRODUÇÃO SOBRE OS SEGUINTES PADRÕES LOGO APÓS UM FALAR SOBRE A CLASSE E O QUE ELA FAZ NO PROJETO EM SI, NO NOSSO CASO CAD/USER!
+BEM PROVAVEL QUE EU DIVIDA EM 3 PAGES CADA UM RELATANDO SOBRE 1 PADRÃO. PARA FICAR MELHOR DIVIDIDO.
+
+* Singleton:<br/>
+
+* Proxy:<br/>
+
+* Command:<br/>
+
+>[20:45] Antonia Vanessa Dias Araujo<br/>
+O wiki do git deve conter:<br/>
+
+>[20:46] Antonia Vanessa Dias Araujo<br/>
+1 pagina  - apresentando a aplicação, os requisitos funcionais e quais os padrões que serão utilizados<br/>
+
+>[20:47] Antonia Vanessa Dias Araujo<br/>
+1 página  para apresentar cada um dos padrões utilizados na aplicação individualmente.<br/>
+
+>cada pagina de apresentação dos padrões deve conter : <br/>
+>a estrutura das entidades classes e objetos e sua relação ( diagrama de classe), com o nome, métodos e atributos usados na aplicação.<br/>
+>a explicação das relações entre as entidades <br/>
+>e o código relativo a implementação do padrão <br/>
