@@ -1,1 +1,4 @@
-Itens listados logo abaixo
+Padrões usados:
+Singleton
+Proxy
+Command
