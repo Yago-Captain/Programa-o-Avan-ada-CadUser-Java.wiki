@@ -17,4 +17,9 @@ O wiki do git deve conter:<br/>
 >[20:47] Antonia Vanessa Dias Araujo<br/>
 1 página  para apresentar cada um dos padrões utilizados na aplicação individualmente.<br/>
 
+>cada pagina de apresentação dos padrões deve conter : <br/>
+>a estrutura das entidades classes e objetos e sua relação ( diagrama de classe), com o nome, métodos e atributos usados na aplicação.<br/>
+>a explicação das relações entre as entidades <br/>
+>e o código relativo a implementação do padrão <br/>
+
 
