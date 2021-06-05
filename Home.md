@@ -8,7 +8,7 @@ BEM PROVAVEL QUE EU DIVIDA EM 3 PAGES CADA UM RELATANDO SOBRE 1 PADRÃO. PARA FI
 
 [2. Proxy](https://github.com/Yago-Captain/Programa-o-Avan-ada-CadUser-Java/wiki/Proxy)<br/>
 
-[3. Command]()<br/>
+[3. Command](https://github.com/Yago-Captain/Programa-o-Avan-ada-CadUser-Java/wiki/Command)<br/>
 
 >[20:45] Antonia Vanessa Dias Araujo<br/>
 O wiki do git deve conter no MÍNIMO 4 páginas::<br/>
