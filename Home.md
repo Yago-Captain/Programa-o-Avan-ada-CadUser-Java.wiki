@@ -4,11 +4,11 @@ _**SUMÁRIO**<br/>_
 UMA BREVE INTRODUÇÃO SOBRE OS SEGUINTES PADRÕES LOGO APÓS UM FALAR SOBRE A CLASSE E O QUE ELA FAZ NO PROJETO EM SI, NO NOSSO CASO CAD/USER!
 BEM PROVAVEL QUE EU DIVIDA EM 3 PAGES CADA UM RELATANDO SOBRE 1 PADRÃO. PARA FICAR MELHOR DIVIDIDO.
 
-* Singleton:<br/>[1. O que é Engenharia de Software?]()<br/>
+[1. Singleton](https://github.com/Yago-Captain/Programa-o-Avan-ada-CadUser-Java/wiki/Singleton)<br/>
 
-* Proxy:<br/>
+[2. Proxy]<br/>
 
-* Command:<br/>
+[3. Command]<br/>
 
 >[20:45] Antonia Vanessa Dias Araujo<br/>
 O wiki do git deve conter:<br/>
