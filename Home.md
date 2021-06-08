@@ -1,5 +1,10 @@
+**BEM-VINDO AO WIKI**!!📖
+>As páginas a seguir tem como objetivo ajudar a sua fome por conhecimento, ao mesmo tempo em que conhecem um pouco mais sobre o nosso projeto.<br/>
+>As informações contidas nessas páginas foram feito por um grupo, reunindo informações dos mais diversos meios até chegar nesse resultado, espero que gostem.<br/>
+
 _**SUMÁRIO**🔎<br/>_
->**Uma breve introdução**🧾
+
+**Uma breve introdução**🧾
 
 A Aplicação: O Nosso projeto é um cadastro de usuários, é uma aplicação criada com a mentalidade de que posso ser reutilizada para diversos projetos que tenham a necessidade da implementação de algo do tipo.<br/>
 Nossa aplicação é totalmente funcional, com tela de cadastros, tela de login, tela de ADM e uma tela logada, onde só pode ser acessada caso o usuário tenha se cadastrado previamente, a integração com o banco de dados foi configurada e é o que nos permite, além do padrão proxy, garantir que apenas usuários pré-cadastrados consigam logar.
