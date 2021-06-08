@@ -6,7 +6,7 @@ _**SUMÁRIO**🔎<br/>_
 
 **Uma breve introdução**🧾
 
-A Aplicação: O Nosso projeto é um cadastro de usuários, é uma aplicação criada com a mentalidade de que posso ser reutilizada para diversos projetos que tenham a necessidade da implementação de algo do tipo.<br/>
+A Aplicação: O Nosso projeto é um cadastro de usuários, é uma aplicação criada com a mentalidade de que possa ser reutilizada para diversos projetos que tenham a necessidade da implementação de algo do tipo.<br/>
 Nossa aplicação é totalmente funcional, com tela de cadastros, tela de login, tela de ADM e uma tela logada, onde só pode ser acessada caso o usuário tenha se cadastrado previamente, a integração com o banco de dados foi configurada e é o que nos permite, além do padrão proxy, garantir que apenas usuários pré-cadastrados consigam logar.
 Foi um projeto Feito em Java e utilizou os padrões Singleton, Proxy e Command.<br/>
 
