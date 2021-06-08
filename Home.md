@@ -1,5 +1,14 @@
 _**SUMÁRIO**<br/>_
 
+A Aplicação: O Nosso projeto é um cadastro de usuários, é uma aplicação criada com a mentalidade de que posso ser reutilizada para diversos projetos que tenham a necessidade da implementação de algo do tipo.<br/>
+Nossa aplicação é totalmente funcional, com tela de cadastros, tela de login, tela de ADM e uma tela logada, onde só pode ser acessada caso o usuário tenha se cadastrado previamente, a integração com o banco de dados foi configurada e é o que nos permite, além do padrão proxy, garantir que apenas usuários pré-cadastrados consigam logar.
+Foi um projeto Feito em Java e utilizou os padrões Singleton, Proxy e Command.<br/>
+Singleton: Usamos o Singleton em algumas classes, para manter as variáveis da mesma em private, é um padrão importante, pois assim podemos controlar melhor o que as classes permitem.<br/>
+Proxy: O Proxy foi importante para a parte de login, onde permitimos o acesso a apenas a pessoas previamente cadastradas, sem o proxy não conseguiríamos programar essa parte, pois é exatamente esse padrão que garante a necessidade de um cadastro.<br/>
+Command: Provavelmente o padrão mais utilizado no projeto, onde ele foi utilizado tanto para salvar as informações no banco de dados quanto para a chamada de telas diferentes, um dos padrões mais importantes utilizados aqui.<br/>
+
+
+
 **Padrões usados**:<br/>
 UMA BREVE INTRODUÇÃO SOBRE OS SEGUINTES PADRÕES LOGO APÓS UM FALAR SOBRE A CLASSE E O QUE ELA FAZ NO PROJETO EM SI, NO NOSSO CASO CAD/USER!
 BEM PROVAVEL QUE EU DIVIDA EM 3 PAGES CADA UM RELATANDO SOBRE 1 PADRÃO. PARA FICAR MELHOR DIVIDIDO.
@@ -14,8 +23,8 @@ BEM PROVAVEL QUE EU DIVIDA EM 3 PAGES CADA UM RELATANDO SOBRE 1 PADRÃO. PARA FI
 O wiki do git deve conter no MÍNIMO 4 páginas::<br/>
 
 >[20:46] Antonia Vanessa Dias Araujo<br/>
-1 pagina  - apresentando a aplicação, os requisitos funcionais e quais os padrões que serão utilizados<br/>
 
+1 pagina  - apresentando a aplicação, os requisitos funcionais e quais os padrões que serão utilizados<br/>
 >[20:47] Antonia Vanessa Dias Araujo<br/>
 1 página  para apresentar cada um dos padrões utilizados na aplicação individualmente.<br/>
 
