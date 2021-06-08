@@ -12,7 +12,7 @@ Foi um projeto Feito em Java e utilizou os padrões Singleton, Proxy e Command.<
 
 [Singleton](https://github.com/Yago-Captain/Programa-o-Avan-ada-CadUser-Java/wiki/Singleton): Usamos o Singleton em algumas classes, para manter as variáveis da mesma em private, é um padrão importante, pois assim podemos controlar melhor o que as classes permitem.<br/>
 
-[Proxy](https://github.com/Yago-Captain/Programa-o-Avan-ada-CadUser-Java/wiki/Proxy): O Proxy foi importante para a parte de login, onde permitimos o acesso a apenas a pessoas previamente cadastradas, sem o proxy não conseguiríamos programar essa parte, pois é exatamente esse padrão que garante a necessidade de um cadastro.<br/>
+[Proxy](https://github.com/Yago-Captain/Programa-o-Avan-ada-CadUser-Java/wiki/Proxy): O Proxy foi importante para a parte de login, onde permitimos o acesso, apenas a pessoas previamente cadastradas, sem o proxy não conseguiríamos programar essa parte, pois é exatamente esse padrão que garante a necessidade de um cadastro.<br/>
 
 [Command](https://github.com/Yago-Captain/Programa-o-Avan-ada-CadUser-Java/wiki/Command): Provavelmente o padrão mais utilizado no projeto, onde ele foi utilizado tanto para salvar as informações no banco de dados quanto para a chamada de telas diferentes, um dos padrões mais importantes utilizados aqui.<br/>
 
