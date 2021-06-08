@@ -3,9 +3,12 @@ _**SUMÁRIO**<br/>_
 A Aplicação: O Nosso projeto é um cadastro de usuários, é uma aplicação criada com a mentalidade de que posso ser reutilizada para diversos projetos que tenham a necessidade da implementação de algo do tipo.<br/>
 Nossa aplicação é totalmente funcional, com tela de cadastros, tela de login, tela de ADM e uma tela logada, onde só pode ser acessada caso o usuário tenha se cadastrado previamente, a integração com o banco de dados foi configurada e é o que nos permite, além do padrão proxy, garantir que apenas usuários pré-cadastrados consigam logar.
 Foi um projeto Feito em Java e utilizou os padrões Singleton, Proxy e Command.<br/>
-Singleton: Usamos o Singleton em algumas classes, para manter as variáveis da mesma em private, é um padrão importante, pois assim podemos controlar melhor o que as classes permitem.<br/>
-Proxy: O Proxy foi importante para a parte de login, onde permitimos o acesso a apenas a pessoas previamente cadastradas, sem o proxy não conseguiríamos programar essa parte, pois é exatamente esse padrão que garante a necessidade de um cadastro.<br/>
-Command: Provavelmente o padrão mais utilizado no projeto, onde ele foi utilizado tanto para salvar as informações no banco de dados quanto para a chamada de telas diferentes, um dos padrões mais importantes utilizados aqui.<br/>
+
+[Singleton](https://github.com/Yago-Captain/Programa-o-Avan-ada-CadUser-Java/wiki/Singleton): Usamos o Singleton em algumas classes, para manter as variáveis da mesma em private, é um padrão importante, pois assim podemos controlar melhor o que as classes permitem.<br/>
+
+[Proxy](https://github.com/Yago-Captain/Programa-o-Avan-ada-CadUser-Java/wiki/Proxy): O Proxy foi importante para a parte de login, onde permitimos o acesso a apenas a pessoas previamente cadastradas, sem o proxy não conseguiríamos programar essa parte, pois é exatamente esse padrão que garante a necessidade de um cadastro.<br/>
+
+[Command](https://github.com/Yago-Captain/Programa-o-Avan-ada-CadUser-Java/wiki/Command): Provavelmente o padrão mais utilizado no projeto, onde ele foi utilizado tanto para salvar as informações no banco de dados quanto para a chamada de telas diferentes, um dos padrões mais importantes utilizados aqui.<br/>
 
 
 
