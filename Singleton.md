@@ -1,4 +1,4 @@
-**Singleton**<br/>
+**Singleton**📟<br/>
 
 A classe DAO é responsável por possibilitar a conexão da aplicação com o banco de dados, inserir as informações desejadas pelo “Usuario” nas tabelas e outras respectivas funções, como a busca de dados no BD.<br/>
 
