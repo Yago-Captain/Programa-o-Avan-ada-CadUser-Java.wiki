@@ -1,4 +1,5 @@
 **Proxy**📟<br/>
+
 O objetivo do Proxy é basicamente controlar o acesso a um objeto, e no nosso caso foi utilizado tanto na tela de cadastro para controlar como os dados chegariam ao banco de dados, quanto na tela de login, para controlar quem pode ou não logar no sistema baseado em cadastros prévios.<br/>
 
 O Proxy foi utilizado de duas formas, inicialmente como Proxy de Registro na parte de cadastro, onde nós registramos os dados e conferimos se eles estão de acordo com os requisitos antes de salvar no banco de dados.<br/>
