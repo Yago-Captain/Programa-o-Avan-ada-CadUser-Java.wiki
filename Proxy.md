@@ -19,3 +19,13 @@ E posteriormente como Proxy de proteção, onde nós utilizamos o proxy para che
 </div>
 
 Classe DAO encontrando e salvando os dados<br/>
+<div align="center">
+
+![imagem](https://github.com/Yago-Captain/Programa-o-Avan-ada-CadUser-Java/blob/main/proxy%2003.png)<br/>
+
+</div>
+<div align="center">
+
+![imagem](https://github.com/Yago-Captain/Programa-o-Avan-ada-CadUser-Java/blob/main/proxy%2004.png)<br/>
+
+</div>
