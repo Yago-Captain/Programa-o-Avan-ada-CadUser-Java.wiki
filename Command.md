@@ -1,4 +1,4 @@
-**Command**<br/>
+**Command**📟<br/>
 
 Servlets são classes Java, desenvolvidas para tratar requisições recebidas de clientes Web, como por exemplo, os Browsers (Google Chrome e Mozilla Firefox).<br/>
 
