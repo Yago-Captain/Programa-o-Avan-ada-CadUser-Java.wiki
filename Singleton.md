@@ -1,8 +1,16 @@
-**Padrões usados**:<br/>
-UMA BREVE INTRODUÇÃO SOBRE OS SEGUINTES PADRÕES LOGO APÓS UM FALAR SOBRE A CLASSE E O QUE ELA FAZ NO PROJETO EM SI, NO NOSSO CASO CAD/USER!
-BEM PROVAVEL QUE EU DIVIDA EM 3 PAGES CADA UM RELATANDO SOBRE 1 PADRÃO. PARA FICAR MELHOR DIVIDIDO.
+**Singleton**<br/>
 
-* Singleton:<br/>
+A classe DAO é responsável por possibilitar a conexão da aplicação com o banco de dados, inserir as informações desejadas pelo “Usuario” nas tabelas e outras respectivas funções, como a busca de dados no BD.<br/>
+
+Como se trata de uma conexão com o BD, a mesma deve ter seus atributos inalterados para evitar o comprometimento da conexão. Então, usamos o Singleton, para manter as variáveis da mesma em “private” e “final”, para impedir sua alteração por qualquer outra classe ou objeto.<br/>
+<div align="center">
+
+![imagem](https://github.com/Yago-Captain/Programa-o-Avan-ada-CadUser-Java/blob/main/singleton.png)<br/>
+
+</div>
+
+
+
 
 
 
