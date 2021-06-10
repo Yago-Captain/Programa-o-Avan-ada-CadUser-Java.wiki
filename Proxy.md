@@ -6,7 +6,7 @@ O Proxy foi utilizado de duas formas, inicialmente como Proxy de Registro na par
 
 <div align="center">
 
-![imagem]()<br/>
+![imagem](https://github.com/Yago-Captain/Programa-o-Avan-ada-CadUser-Java/blob/main/proxy%2001.png)<br/>
 
 </div>
 
@@ -14,7 +14,7 @@ E posteriormente como Proxy de proteção, onde nós utilizamos o proxy para che
 
 <div align="center">
 
-![imagem]()<br/>
+![imagem](https://github.com/Yago-Captain/Programa-o-Avan-ada-CadUser-Java/blob/main/proxy%2002.png)<br/>
 
 </div>
 
