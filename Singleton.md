@@ -2,7 +2,8 @@
 
 <div align="center">
 
-**Diagrama de Classe**
+**Diagrama de Classe**<br/>
+*Estrutura*
 
 ![imagem](https://github.com/Yago-Captain/Programa-o-Avan-ada-CadUser-Java/blob/main/Diagrama%2001.png)<br/>
 
