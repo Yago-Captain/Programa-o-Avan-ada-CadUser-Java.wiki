@@ -4,7 +4,7 @@
 **Diagrama de Classe**<br/>
 *Estrutura*
 
-![imagem]()<br/>
+![imagem](https://github.com/Yago-Captain/Programa-o-Avan-ada-CadUser-Java/blob/main/Diagrama%2002.png)<br/>
 
 </div><br/>
 
