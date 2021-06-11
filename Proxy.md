@@ -1,4 +1,13 @@
 **Proxy**📟<br/>
+<div align="center">
+
+**Diagrama de Classe**
+
+![imagem]()<br/>
+
+</div><br/>
+
+**Código relativo a implementação**<br/>
 
 O objetivo do Proxy é basicamente controlar o acesso a um objeto, e no nosso caso foi utilizado tanto na tela de cadastro para controlar como os dados chegariam ao banco de dados, quanto na tela de login, para controlar quem pode ou não logar no sistema baseado em cadastros prévios.<br/>
 
