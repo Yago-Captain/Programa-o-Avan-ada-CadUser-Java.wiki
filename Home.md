@@ -2,6 +2,14 @@
 >As páginas a seguir tem como objetivo ajudar a sua fome por conhecimento, ao mesmo tempo em que conhecem um pouco mais sobre o nosso projeto.<br/>
 >As informações contidas nessas páginas foram feito por um grupo, reunindo informações dos mais diversos meios até chegar nesse resultado, espero que gostem.<br/>
 
+<div align="center">
+
+**Requisitos do projeto**
+
+![imagem](https://github.com/Yago-Captain/Programa-o-Avan-ada-CadUser-Java/blob/main/requisitos.png)<br/>
+
+</div><br/>
+
 _**SUMÁRIO**🔎<br/>_
 
 **Uma breve introdução**🧾
@@ -25,6 +33,8 @@ Foi um projeto Feito em Java e utilizou os padrões Singleton, Proxy e Command.<
 [2. Proxy](https://github.com/Yago-Captain/Programa-o-Avan-ada-CadUser-Java/wiki/Proxy)📁<br/>
 
 [3. Command](https://github.com/Yago-Captain/Programa-o-Avan-ada-CadUser-Java/wiki/Command)📁<br/>
+
+
 
 <br/>
 >Anotação<br/>
