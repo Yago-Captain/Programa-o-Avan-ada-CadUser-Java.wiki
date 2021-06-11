@@ -1,7 +1,8 @@
 **Proxy**📟<br/>
 <div align="center">
 
-**Diagrama de Classe**
+**Diagrama de Classe**<br/>
+*Estrutura*
 
 ![imagem]()<br/>
 
