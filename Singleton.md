@@ -2,9 +2,11 @@
 
 <div align="center">
 
+**Diagrama de Classe**
+
 ![imagem](https://github.com/Yago-Captain/Programa-o-Avan-ada-CadUser-Java/blob/main/Diagrama%2001.png)<br/>
 
-</div>
+</div><br/>
 
 
 A classe DAO é responsável por possibilitar a conexão da aplicação com o banco de dados, inserir as informações desejadas pelo “Usuario” nas tabelas e outras respectivas funções, como a busca de dados no BD.<br/>
