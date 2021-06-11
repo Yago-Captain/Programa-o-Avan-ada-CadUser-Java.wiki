@@ -2,7 +2,7 @@
 
 <div align="center">
 
-![imagem](https://github.com/Yago-Captain/Programa-o-Avan-ada-CadUser-Java/blob/main/diagrama.jpg)<br/>
+![imagem](https://github.com/Yago-Captain/Programa-o-Avan-ada-CadUser-Java/blob/main/Diagrama%2001.png)<br/>
 
 </div>
 
